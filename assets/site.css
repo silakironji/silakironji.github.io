@@ -338,3 +338,9 @@ ul { list-style: none; }
 .post video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; filter: grayscale(1) brightness(.6); transition: transform 1.1s var(--ease), filter .6s; }
 .post:hover video { transform: scale(1.05); filter: grayscale(.2) brightness(.55); }
 .hero-long { font-size: clamp(44px, 8vw, 150px); }
+
+/* Wordmark collapses SILA_KIRONJI -> S_K on scroll (like Brett's B_A) */
+.mark .mk-r { display: inline-block; overflow: hidden; white-space: nowrap; vertical-align: bottom; transition: max-width .7s var(--ease), opacity .45s ease; }
+.nav.compact .mark .mk-r { max-width: 0 !important; opacity: 0; }
+.nav.compact .mark .mk-r + .bar { transition-delay: .1s; }
+@media (prefers-reduced-motion: reduce) { .mark .mk-r { transition: none; } }

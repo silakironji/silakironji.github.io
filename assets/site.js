@@ -1,7 +1,15 @@
 (function () {
   const nav = document.getElementById("nav");
   const hero = document.querySelector(".hero");
-  const onScroll = () => nav.classList.toggle("solid", !hero || window.scrollY > window.innerHeight * 0.6);
+  // Lock each hidden part of the wordmark to its real width so the collapse animates smoothly
+  const parts = nav.querySelectorAll(".mk-r");
+  const sizeMark = () => parts.forEach(el => { el.style.maxWidth = "none"; el.style.maxWidth = el.scrollWidth + "px"; });
+  sizeMark(); addEventListener("resize", sizeMark);
+  if (document.fonts) document.fonts.ready.then(sizeMark);
+  const onScroll = () => {
+    nav.classList.toggle("solid", !hero || window.scrollY > window.innerHeight * 0.6);
+    nav.classList.toggle("compact", window.scrollY > 60);
+  };
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
   const btn = document.querySelector(".menu-btn"), mm = document.getElementById("mobile-menu");
