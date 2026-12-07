@@ -312,7 +312,7 @@ ul { list-style: none; }
 .story .slides img.on { opacity: 1; }
 /* Bio page: all photos black & white */
 .page-bio img { filter: grayscale(1) contrast(1.05) !important; transition: filter .6s ease, opacity 1.2s ease, transform 1.2s var(--ease) !important; }
-.page-bio .hero:hover img, .page-bio figure:hover img, .page-bio .awards li:hover img { filter: none !important; }
+.page-bio figure:hover img, .page-bio .awards li:hover img { filter: none !important; }
 .split-body .awards li:last-child:nth-child(odd) { grid-column: 1 / -1; min-height: 0; }
 .split-body .awards li:last-child:nth-child(odd) { grid-column: auto; }
 .awards .award-wide { grid-column: 1 / -1; }
