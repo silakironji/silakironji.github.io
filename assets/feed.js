@@ -12,6 +12,15 @@
 */
 window.FEED = [
   {
+    date: "2026-05-27",
+    type: "Press",
+    source: "The Next Africa",
+    title: "12 startups, 4 countries: Intelli selected for the inaugural Scale Velocity Lab cohort",
+    url: "https://magazine.thenextafrica.com/12-startups-4-countries-east-africas-new-scale-up-founders-enter-high-stakes-growth-arena/",
+    img: "assets/img/africa-week-2025.jpg",
+    imgPos: "50% 30%"
+  },
+  {
     date: "2026-05-12",
     type: "Press",
     source: "We Are Tech Africa",
